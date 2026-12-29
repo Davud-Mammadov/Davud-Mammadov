@@ -1,17 +1,29 @@
-# Davud Mammadov
+<p align="center"><img src="profile-header.svg" alt="Davud Mammadov — Open source AI skills and developer tools" width="100%"></p>
 
-**Building open-source skills for AI agents and developer tools.**
+<p align="center"><b>EN</b> &nbsp;·&nbsp; <a href="https://github.com/Davud-Mammadov/Davud-Mammadov/blob/main/README.az.md">AZ</a> &nbsp;·&nbsp; <a href="https://github.com/Davud-Mammadov/Davud-Mammadov/blob/main/README.ru.md">RU</a></p>
 
-Founder of NÖQTƏ. I focus on practical, reusable workflows for Codex, Claude Code and Antigravity.
+## Building tools that make AI agents more useful
 
-### What I build
+I'm Davud Mammadov, founder of **NÖQTƏ**. I build open-source AI agent skills and developer tools that help turn everyday tasks into reliable, repeatable workflows.
 
-- **AI agent skills** — focused instructions and tooling for real development tasks.
-- **Localization** — source-grounded terminology and more natural Azerbaijani text.
-- **Developer workflows** — quality checks, reproducible tests and automation.
+### What I work on
 
----
+| Focus | Purpose |
+| --- | --- |
+| **AI agent skills** | Practical skills for Codex, Claude Code and Antigravity. |
+| **Localization** | Natural Azerbaijani translations, source-based terminology and consistency checks. |
+| **Developer tools** | Testing, automation and quality checks for real development work. |
 
-Azərbaycan dilində süni intellekt agentləri üçün açıq mənbəli alətlər və skill-lər hazırlayıram.
+### How I build
 
-[Instagram · @itsdavudmammadov](https://www.instagram.com/itsdavudmammadov/)
+- Start with a real problem and make the tool easy to use.
+- Prefer clear instructions, reproducible tests and transparent results.
+- Design for multiple agent platforms rather than a single model.
+
+### Follow the work
+
+[**Personal Instagram · @itsdavudmammadov**](https://www.instagram.com/itsdavudmammadov/) — projects, experiments and the process behind them.
+
+[**NÖQTƏ · @noqte.ai**](https://www.instagram.com/noqte.ai/) — technology, AI and useful tools.
+
+[Explore repositories ↗](https://github.com/Davud-Mammadov?tab=repositories)
