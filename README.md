@@ -1,16 +1,17 @@
-## Hi there 👋
+# Davud Mammadov
 
-<!--
-**Davud-Mammadov/Davud-Mammadov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building open-source skills for AI agents and developer tools.**
 
-Here are some ideas to get you started:
+Founder of NÖQTƏ. I focus on practical, reusable workflows for Codex, Claude Code and Antigravity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I build
+
+- **AI agent skills** — focused instructions and tooling for real development tasks.
+- **Localization** — source-grounded terminology and more natural Azerbaijani text.
+- **Developer workflows** — quality checks, reproducible tests and automation.
+
+---
+
+Azərbaycan dilində süni intellekt agentləri üçün açıq mənbəli alətlər və skill-lər hazırlayıram.
+
+[Instagram · @itsdavudmammadov](https://www.instagram.com/itsdavudmammadov/)
